@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>RTO Services| Deepak Sharma RTO Consultant </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+<meta name="keywords" content="RTO Consultant Jaipur, RC Transfer, Vehicle NOC, DL services, Hypothecation removal, E-Challan Payment, Vehicle Insurance, RTO Agent in Rajasthan, Deepak Sharma RTO" />
+    <meta name="description" content="Deepak Sharma RTO Consultant provides fast and reliable RTO services across Rajasthan. Expert help for RC Transfer, DL, NOC, and all RTO document work." />
+    <meta name="csrf-token" content="STATIC_TOKEN">
+    <meta name="google-site-verification" content="your-unique-verification-code" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+        
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for Hero section background (RTO related) */
+        #home {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        /* Slider Container and Slides */
+        .slider-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0; 
+            transition: opacity 1.5s ease-in-out;
+            /* Dark Overlay for text readability (CRITICAL) */
+            box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.75);
+            z-index: 0; 
+        }
+        .slider-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+        /* Slide Navigation Buttons */
+        .slider-nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 20;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 1rem;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+        .slider-nav-btn:hover {
+            background-color: rgba(255, 255, 255, 0.4);
+        }
+        /* Content overlay positioning */
+        .hero-content-overlay {
+            position: relative;
+            z-index: 10;
+        }
+        /* Responsive Navbar Toggle */
+        .mobile-menu-open {
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 64px;
+            left: 0;
+            right: 0;
+            background-color: #1f2937;
+            z-index: 10;
+            padding: 1rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .mobile-menu-open a {
+            padding: 0.75rem 1.5rem;
+            color: #d1d5db;
+            transition: background-color 0.2s;
+        }
+        .mobile-menu-open a:hover {
+            background-color: #374151; 
+            color: white;
+        }
+        /* Popup Modal Styles */
+        .rto-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: none; 
+            align-items: center;
+            justify-content: center;
+            z-index: 50;
+        }
+        .modal-content {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 2.5rem;
+            max-width: 90%;
+            width: 500px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            position: relative;
+        }
+        /* Button Styling */
+        .rto-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .rto-btn-primary {
+            background-color: #3b82f6; /* Blue */
+            color: white;
+        }
+        .rto-btn-primary:hover {
+            background-color: #2563eb;
+            transform: translateY(-1px);
+        }
+        /* Floating WhatsApp Button Animation */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(52, 211, 153, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+        }
+        .animate-pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        /* Custom icon size for Utility icons */
+        .utility-icon {
+            font-size: 3.5rem; 
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    
+    <header class="fixed top-0 w-full bg-white shadow-xl z-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="index.html" class="flex items-center text-2xl font-extrabold text-blue-600 tracking-wider">
+                <i class="bx bxs-car-wash text-3xl text-red-500 mr-2"></i> RTO WORKS SERVICES
+            </a>
+            
+            <nav id="navbar-desktop" class="hidden md:flex space-x-6 items-center">
+                <a class="text-gray-700 hover:text-blue-600 transition duration-300 font-medium" href="index.html">Home</a>
+                <a class="text-gray-700 hover:text-blue-600 transition duration-300 font-medium" href="services.html">Services</a> <a class="text-gray-700 hover:text-blue-600 transition duration-300 font-medium" href="index.html#utility-services">Utility Services</a>
+                <a class="text-gray-700 hover:text-blue-600 transition duration-300 font-medium" href="index.html#about-us">About Us</a>
+                <a class="text-gray-700 hover:text-blue-600 transition duration-300 font-medium" href="index.html#quote-form-section">Free Quote</a>
+                
+                <a class="p-2 text-white bg-green-500 hover:bg-green-600 transition duration-300 rounded-full shadow-lg" href="https://wa.me/918740919795" target="_blank" aria-label="WhatsApp Chat">
+                    <i class="bx bxl-whatsapp text-xl"></i>
+                </a>
+            </nav>
+            <button id="mobile-nav-toggle" class="md:hidden p-2 text-gray-700 focus:outline-none" aria-label="Toggle navigation">
+                <i class="bx bx-menu text-3xl"></i>
+            </button>
+        </div>
+        
+        <div id="navbar-mobile" class="mobile-menu-open md:hidden">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a> <a href="index.html#utility-services">Utility Services</a>
+            <a href="index.html#about-us">About Us</a>
+            <a href="index.html#quote-form-section">Free Quote</a>
+            <a class="mt-2 bg-green-600 text-white rounded-lg mx-4 text-center" href="https://wa.me/918740919795" target="_blank">
+                <i class="bx bxl-whatsapp text-lg align-middle mr-1"></i> WhatsApp Chat
+            </a>
+        </div>
+    </header>
+    
+    <main id="main">
+        
+        <section id="home" class="min-h-screen flex items-center justify-center p-4">
+            
+            <div id="slider-container" class="absolute inset-0">
+                <div class="slider-slide active" data-index="0" style="background-image: url('images/document_processing.jpg'); background-position: center;"></div>
+                <div class="slider-slide" data-index="1" style="background-image: url('images/driving_school_car.jpg'); background-position: center;"></div>
+                <div class="slider-slide" data-index="2" style="background-image: url('images/rto_office_building.jpg'); background-position: center;"></div>
+                <div class="slider-slide" data-index="3" style="background-image: url('images/vehicle_registration_plate.jpg'); background-position: center;"></div>
+                <div class="slider-slide" data-index="4" style="background-image: url('images/digital_rto_services.jpg'); background-position: center;"></div>
+            </div>
+            
+            <button id="prevBtn" class="slider-nav-btn left-4 hidden md:block" aria-label="Previous Slide">
+                <i class="bx bx-chevron-left text-4xl"></i>
+            </button>
+            <button id="nextBtn" class="slider-nav-btn right-4 hidden md:block" aria-label="Next Slide">
+                <i class="bx bx-chevron-right text-4xl"></i>
+            </button>
+            
+            <div class="hero-content-overlay max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl sm:text-7xl font-extrabold mb-4 leading-tight text-white drop-shadow-lg"
+                    data-aos="fade-up" data-aos-duration="1200">
+                    ALL RAJASTHAN RTO WORK
+                </h1>
+                <p class="text-xl sm:text-2xl text-white mb-8 drop-shadow-md"
+                    data-aos="fade-up" data-aos-delay="500">
+                    RC, DL, NOC, Hypothecation - Expert RTO Consultant
+                </p>
+                <a onclick="openPopup()" class="rto-btn rto-btn-primary inline-block text-lg cursor-pointer" 
+                    data-aos="fade-up" data-aos-delay="800">
+                    सवाल पूछें (Ask a Question)
+                </a>
+            </div>
+        </section>
+        
+        <section id="consultant-services" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <h2 class="text-3xl font-extrabold text-center text-gray-800 mb-12" 
+                    data-aos="zoom-in">
+                    हमारी मुख्य RTO कंसल्टेंसी सेवाएँ
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <a href="services.html#dl-services" class="service-card p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-500 text-center group block" 
+                         data-aos="fade-right" data-aos-delay="0">
+                        <i class="bx bxs-id-card text-5xl text-purple-600 mb-4 group-hover:scale-110 transition duration-300"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">ड्राइविंग लाइसेंस सेवाएँ</h3>
+                        <p class="text-gray-600">नया/लर्निंग DL, रिन्यूअल, डुप्लीकेट, और अंतर्राष्ट्रीय परमिट।</p>
+                    </a>
+
+                    <a href="services.html#registration" class="service-card p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-500 text-center group block" 
+                         data-aos="fade-up" data-aos-delay="150">
+                        <i class="bx bxs-file-doc text-5xl text-blue-600 mb-4 group-hover:scale-110 transition duration-300"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">RC (पंजीकरण) सेवाएँ</h3>
+                        <p class="text-gray-600">RC ट्रांसफर, डुप्लीकेट RC, RC particulars, पता परिवर्तन।</p>
+                    </a>
+
+                    <a href="services.html#noc-hp" class="service-card p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-500 text-center group block" 
+                         data-aos="fade-left" data-aos-delay="300">
+                        <i class="bx bxs-badge-check text-5xl text-red-600 mb-4 group-hover:scale-110 transition duration-300"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">NOC और HP हटाना</h3>
+                        <p class="text-gray-600">दूसरे राज्य के लिए NOC और लोन समाप्ति पर हाइपोथिकेशन हटाना।</p>
+                    </a>
+                    
+                    <a href="services.html#insurance" class="service-card p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-500 text-center group block" 
+                         data-aos="fade-right" data-aos-delay="450">
+                        <i class="bx bxs-shield-alt-2 text-5xl text-green-600 mb-4 group-hover:scale-110 transition duration-300"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">वाहन बीमा सेवाएँ</h3>
+                        <p class="text-gray-600">टू-व्हीलर, फोर-व्हीलर बीमा, रिन्यूअल और Instant Quote/Support।</p>
+                    </a>
+
+                    <a href="services.html#challan" class="service-card p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-500 text-center group block" 
+                         data-aos="fade-up" data-aos-delay="600">
+                        <i class="bx bxs-dollar-circle text-5xl text-orange-600 mb-4 group-hover:scale-110 transition duration-300"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">ई-चालान कंपाउंडिंग</h3>
+                        <p class="text-gray-600">पेंडिंग चालान जांचना, कंपाउंडिंग और त्वरित भुगतान समाधान।</p>
+                    </a>
+
+                    <a href="services.html#fitness" class="service-card p-6 bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-500 text-center group block" 
+                         data-aos="fade-left" data-aos-delay="750">
+                        <i class="bx bxs-car-garage text-5xl text-yellow-600 mb-4 group-hover:scale-110 transition duration-300"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">फिटनेस और परमिट</h3>
+                        <p class="text-gray-600">सभी प्रकार के वाहनों के लिए फिटनेस सर्टिफिकेट और परमिट कार्य।</p>
+                    </a>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="utility-services" class="py-16 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <h2 class="text-3xl font-extrabold text-center text-gray-800 mb-12" 
+                    data-aos="fade-down">
+                    नागरिकों के लिए उपयोगी जानकारी सेवाएँ (Parivahan)
+                </h2>
+                
+                <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+                    
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="0">
+                        <i class="bx bx-search-alt text-blue-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">DL/RC स्टेटस चेक</p>
+                    </a>
+                    
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <i class="bx bxs-report text-red-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">जुर्माना (Offences) रिपोर्ट</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <i class="bx bx-calendar-check text-indigo-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">वाहन की आयु (Age)</p>
+                    </a>
+                    
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                        <i class="bx bxs-building-house text-green-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">पंजीकरण प्राधिकरण</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="400">
+                        <i class="bx bxs-bank text-orange-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">वाहन कर भुगतान</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="500">
+                        <i class="bx bxs-car-mechanic text-gray-700 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">वाहन/सारथी सेवाएँ</p>
+                    </a>
+                    
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="600">
+                        <i class="bx bxs-user-detail text-teal-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">मालिक का नाम</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="700">
+                        <i class="bx bxs-car text-pink-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">मेकर और मॉडल</p>
+                    </a>
+                    
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="800">
+                        <i class="bx bxs-gas-pump text-yellow-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">ईंधन का प्रकार</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="900">
+                        <i class="bx bxs-truck text-cyan-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">वाहन वर्ग (Class)</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="1000">
+                        <i class="bx bxs-star text-fuchsia-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">फैंसी नंबर चेक</p>
+                    </a>
+
+                    <a href="#" class="p-4 text-center hover:bg-gray-50 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="1100">
+                        <i class="bx bxs-map text-lime-600 utility-icon mx-auto mb-2"></i>
+                        <p class="text-sm text-gray-700 font-medium">निकटतम RTO</p>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+        
+        <section id="about-us" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl text-center p-8 bg-white rounded-lg shadow-xl border-t-4 border-blue-600"
+                data-aos="fade-up">
+                 <h2 class="text-3xl font-extrabold text-gray-800 mb-6" data-aos="fade-down" data-aos-once="true">
+                    RTO WORKS SERVICES के बारे में
+                </h2>
+                <p class="text-lg text-gray-600 mb-4 leading-relaxed" data-aos="fade-up" data-aos-delay="100" data-aos-once="true">
+                    हम राजस्थान में RTO से सम्बंधित सभी कार्यों के लिए एक विश्वसनीय सलाहकार हैं। हमारा लक्ष्य सरकारी प्रक्रियाओं को आपके लिए **सरल, तेज और तनाव-मुक्त** बनाना है। चाहे RC ट्रांसफर हो, DL रिन्यूअल हो, या कोई जटिल कागजी कार्रवाई, हमारी विशेषज्ञ टीम हमेशा आपके साथ है।
+                </p>
+                <p class="text-lg text-blue-600 font-semibold" data-aos="fade-up" data-aos-delay="200" data-aos-once="true">
+                    हमारा वादा: पारदर्शी काम, तय समय में डिलीवरी।
+                </p>
+            </div>
+        </section>
+        
+        <section id="quote-form-section" class="py-16 bg-blue-600 text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center mb-4" data-aos="fade-down">
+                    फ्री कोटेशन प्राप्त करें
+                </h2>
+                <p class="text-center text-xl mb-10 opacity-90" data-aos="fade-down" data-aos-delay="200">
+                    अपनी आवश्यकता बताएं, हम आपको तुरंत WhatsApp पर अनुमानित खर्च बताएंगे।
+                </p>
+                
+                <div class="p-8 md:p-12 bg-white rounded-2xl shadow-2xl" 
+                     data-aos="zoom-in" data-aos-duration="1200">
+                    <form id="quote_form" onsubmit="handleQuoteSubmit(event)" class="space-y-6">
+                        <div id="quote-form-message" class="text-center p-3 mb-4 bg-green-100 text-green-700 rounded-lg hidden"></div>
+                        
+                        <div>
+                            <label for="quote_name" class="block text-sm font-medium text-gray-700">आपका नाम</label>
+                            <input type="text" name="quote_name" id="quote_name" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500 text-gray-800">
+                        </div>
+                        
+                        <div>
+                            <label for="quote_mobile" class="block text-sm font-medium text-gray-700">मोबाइल नंबर (WhatsApp)</label>
+                            <input type="tel" name="quote_mobile" id="quote_mobile" required pattern="[0-9]{10}" maxlength="10" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500 text-gray-800">
+                        </div>
+                        
+                        <div>
+                            <label for="quote_subject" class="block text-sm font-medium text-gray-700">आवश्यक RTO सेवा (उदाहरण: RC Transfer)</label>
+                            <input type="text" name="quote_subject" id="quote_subject" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500 text-gray-800">
+                        </div>
+                        
+                        <div>
+                            <label for="quote_message" class="block text-sm font-medium text-gray-700">विस्तृत संदेश/आवश्यकता</label>
+                            <textarea name="quote_message" id="quote_message" rows="3" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500 text-gray-800"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full rto-btn bg-green-500 text-white hover:bg-green-600">
+                            WhatsApp पर कोटेशन भेजें
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="bg-gray-800 text-white py-12">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+                    
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-400 mb-4">Address & Contact</h3>
+                        <p class="font-bold text-lg mb-2">RTO WORKS SERVICES</p>
+                        <p class="text-gray-400">109, Anukampa Complex,</p>
+                        <p class="text-gray-400">Jhalana RTO Office,</p>
+                        <p class="text-gray-400">Jaipur, Rajasthan - 302004</p>
+                        <p class="text-gray-400 mb-4">India</p>
+                        <p class="text-gray-200">Phone: <a href="tel:+918740919795" class="hover:text-blue-400">+91 8740919795</a></p>
+                        <p class="text-gray-200">Email: <a href="mailto:info@rtoworksservices.in" class="hover:text-blue-400">info@rtoworksservices.in</a></p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-400 mb-4">Quick Links</h3>
+                        <ul>
+                            <li class="mb-2"><a href="index.html" class="text-gray-400 hover:text-white transition duration-300">Home</a></li>
+                            <li class="mb-2"><a href="services.html" class="text-gray-400 hover:text-white transition duration-300">Services</a></li>
+                            <li class="mb-2"><a href="#quote-form-section" class="text-gray-400 hover:text-white transition duration-300">Free Quote</a></li>
+                            <li class="mb-2"><a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy (Example)</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-400 mb-4">Popular RTO Services</h3>
+                        <ul>
+                            <li class="mb-2 text-gray-400">Ownership Transfer</li>
+                            <li class="mb-2 text-gray-400">Duplicate RC</li>
+                            <li class="mb-2 text-gray-400">Hypothecation Deletion</li>
+                            <li class="mb-2 text-gray-400">Driving License</li>
+                            <li class="mb-2 text-gray-400">No Objection Certificate (NOC)</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold text-blue-400 mb-4">Follow Us</h3>
+                        <div class="flex space-x-4 text-3xl">
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="bx bxl-instagram"></i></a>
+                            <a href="https://wa.me/918740919795" target="_blank" class="text-gray-400 hover:text-white transition duration-300"><i class="bx bxl-whatsapp"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="bx bxl-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="border-t border-gray-700 mt-10 pt-6 text-center">
+                    <p class="text-gray-400 text-xs">
+                        &copy; Copyright <span id="current-year-index"></span> RTO WORKS SERVICES. All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+        
+        <div id="rto-modal" class="rto-modal">
+            <div class="modal-content">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-3">आपका सवाल पूछें</h3>
+                <span class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-3xl cursor-pointer" onclick="closePopup()">
+                    &times;
+                </span>
+                
+                <div id="form-message" class="text-center p-3 mb-4 bg-green-100 text-green-700 rounded-lg hidden"></div>
+                
+                <form id="contact_form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">आपका नाम</label>
+                        <input type="text" name="name" id="name" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-2 text-gray-800">
+                    </div>
+                    <div>
+                        <label for="mobile" class="block text-sm font-medium text-gray-700">मोबाइल नंबर</label>
+                        <input type="tel" name="mobile" id="mobile" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-2 text-gray-800">
+                    </div>
+                    <div>
+                        <label for="question" class="block text-sm font-medium text-gray-700">आपका सवाल</label>
+                        <textarea name="question" id="question" rows="3" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-2 text-gray-800"></textarea>
+                    </div>
+                    <button type="submit" class="w-full rto-btn rto-btn-primary">सवाल पोस्ट करें</button>
+                </form>
+            </div>
+        </div>
+        
+    </main>
+    
+    <a href="https://wa.me/918740919795" target="_blank" class="fixed bottom-6 right-6 p-4 bg-green-500 text-white rounded-full shadow-2xl hover:bg-green-600 transition duration-300 z-50 animate-pulse" aria-label="WhatsApp Chat">
+        <i class="bx bxl-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Set Current Year in Footer
+        document.getElementById('current-year-index').textContent = new Date().getFullYear();
+
+        // ===============================================
+        // AOS Initialization
+        // ===============================================
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-in-out',
+        });
+
+        // ===============================================
+        // Hero Slider Logic
+        // ===============================================
+        const slides = document.querySelectorAll('.slider-slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        let currentSlide = 0;
+        let slideInterval;
+
+        function showSlide(index) {
+            // FIX: Ensure correct 5 image indexing
+            const totalSlides = 5; 
+            if (index >= totalSlides) {
+                currentSlide = 0;
+            } else if (index < 0) {
+                currentSlide = totalSlides - 1;
+            } else {
+                currentSlide = index;
+            }
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[currentSlide].classList.add('active');
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        function startSlider() {
+            slideInterval = setInterval(nextSlide, 8000);
+        }
+
+        function stopSlider() {
+            clearInterval(slideInterval);
+        }
+
+        // Event listeners for manual control
+        nextBtn.addEventListener('click', () => {
+            stopSlider(); 
+            nextSlide();
+            startSlider(); 
+        });
+
+        prevBtn.addEventListener('click', () => {
+            stopSlider();
+            prevSlide();
+            startSlider();
+        });
+        
+        showSlide(currentSlide);
+        startSlider();
+
+
+        // ===============================================
+        // Mobile Navigation & Modal Logic
+        // ===============================================
+
+        // 1. Mobile Navigation Toggle
+        const mobileNavToggle = document.getElementById('mobile-nav-toggle');
+        const mobileNavMenu = document.getElementById('navbar-mobile');
+        
+        const toggleMobileMenu = () => {
+            const isMenuOpen = mobileNavMenu.style.display === 'flex';
+            mobileNavMenu.style.display = isMenuOpen ? 'none' : 'flex';
+            mobileNavToggle.innerHTML = isMenuOpen ? '<i class="bx bx-menu text-3xl"></i>' : '<i class="bx bx-x text-3xl"></i>';
+        };
+
+        mobileNavToggle.addEventListener('click', toggleMobileMenu);
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = mobileNavMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNavMenu.style.display = 'none';
+                mobileNavToggle.innerHTML = '<i class="bx bx-menu text-3xl"></i>';
+            });
+        });
+
+        // 2. Contact Form Modal Logic (Existing "सवाल पूछें" form)
+        const modal = document.getElementById('rto-modal');
+        const formMessage = document.getElementById('form-message');
+
+        window.openPopup = function() { // Made global for onclick in HTML
+            modal.style.display = 'flex';
+            formMessage.style.display = 'none';
+        }
+
+        window.closePopup = function() { // Made global for onclick in HTML
+            modal.style.display = 'none';
+            document.getElementById('contact_form').reset();
+        }
+
+        window.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                closePopup();
+            }
+        });
+
+        window.handleFormSubmit = function(event) { // Made global for onsubmit in HTML
+            event.preventDefault();
+            
+            const form = document.getElementById('contact_form');
+            const data = new FormData(form);
+            const name = data.get('name');
+
+            formMessage.textContent = `धन्यवाद, ${name}! आपका सवाल पोस्ट कर दिया गया है। हम जल्द ही आपसे संपर्क करेंगे।`;
+            formMessage.style.display = 'block';
+
+            setTimeout(closePopup, 3000); 
+        }
+
+        // 3. Quote Form Submission Logic (WhatsApp redirection)
+        window.handleQuoteSubmit = function(event) { // Made global for onsubmit in HTML
+            event.preventDefault();
+            
+            const form = document.getElementById('quote_form');
+            const data = new FormData(form);
+            const name = data.get('quote_name');
+            const mobile = data.get('quote_mobile');
+            const subject = data.get('quote_subject');
+            const message = data.get('quote_message');
+
+            const whatsappNumber = '918740919795'; 
+            let quoteText = `*नई कोटेशन पूछताछ (Free Quote)*\n\n`;
+            quoteText += `*नाम:* ${name}\n`;
+            quoteText += `*मोबाइल:* ${mobile}\n`;
+            quoteText += `*विषय (Service):* ${subject}\n`;
+            quoteText += `*संदेश/आवश्यकता:* ${message}\n\n`;
+            quoteText += `यह संदेश RTO WORKS SERVICES वेबसाइट के Free Quote फॉर्म से भेजा गया है।`;
+
+            const encodedMessage = encodeURIComponent(quoteText);
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+            window.open(whatsappUrl, '_blank');
+
+            const quoteMessageDiv = document.getElementById('quote-form-message');
+            quoteMessageDiv.textContent = `आपकी कोटेशन पूछताछ WhatsApp पर तैयार है। कृपया भेजें!`;
+            quoteMessageDiv.style.display = 'block';
+            
+            // Clear form after submission for fresh entry
+            setTimeout(() => {
+                form.reset();
+                quoteMessageDiv.style.display = 'none';
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
